@@ -18,6 +18,8 @@ local Harpoon = {}
 
 Harpoon.__index = Harpoon
 
+print('TESTING')
+
 ---@param harpoon Harpoon
 local function sync_on_change(harpoon)
     local function sync(_)
